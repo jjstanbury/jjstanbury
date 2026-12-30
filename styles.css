@@ -642,7 +642,7 @@ div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,
 .edited-projects>p{font:400 16px/28.8px madefor-text,sans-serif;margin:0 0 36px;text-align:center}
 .project-gallery{display:grid;grid-template-columns:repeat(3,306px);gap:16px 20px;justify-content:center;background:#fcffd7;padding:40px 20px;box-sizing:border-box;max-width:1268px;margin:0 auto}
 .project-card{width:306px;text-align:left;position:relative;padding-bottom:35px}
-.project-card:last-child{grid-column:2}
+.project-card:last-child{grid-column:auto}
 .project-card>img{width:287px;height:323px;display:block;object-fit:cover}
 .project-label{position:relative;box-sizing:border-box;width:255px;min-height:78px;margin:-50px 0 0 50px;padding:14px 13px;background:#d4ffcb}
 .project-label h3{font:400 20px/28px madefor-text,sans-serif;margin:0}
@@ -678,3 +678,5 @@ div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,
 .footer-contact .photo-credit{font-size:13px;line-height:1.5;margin-top:14px}
 .photo-credit a{text-decoration:underline;text-underline-offset:3px}
 .photo-credit a:hover,.photo-credit a:focus-visible{opacity:.65}
+
+.project-card img.dude-project-image{object-fit:contain;background:#fff}
