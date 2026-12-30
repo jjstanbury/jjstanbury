@@ -1,5 +1,0 @@
-DUDE project update
-
-Upload index.html, styles.css, and assets/dude.webp to the same locations in your GitHub repository. Commit the changes and wait for the deployment to complete.
-
-DUDE appears to the left of Jazz Trio/Quartet on desktop. Hovering over its picture underlines its name. Clicking the photo or label opens https://tonymuggs.com/dude in a new tab.
